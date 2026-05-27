@@ -1,0 +1,17 @@
+{
+  "name": "ai-harness-5-30",
+  "type": "module",
+  "scripts": {
+    "agent": "tsx 7-index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "openai": "^4.77.0",
+    "playwright": "^1.50.0"
+  }
+}
